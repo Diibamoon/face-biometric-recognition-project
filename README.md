@@ -58,8 +58,11 @@ The project generates:
 The face biometric recognition system achieved an accuracy of 80% based on 10 tested samples. Eight samples were correctly recognised, while two samples were incorrectly predicted. The average similarity score was 0.85. Therefore, the system demonstrates moderate recognition performance based on the sample dataset.
 
 ## Result
-<img width="1920" height="1021" alt="Screenshot 2026-08-30 223037(1)" src="https://github.com/user-attachments/assets/77dde52e-2d8f-44f2-b808-82e4e0c3cc3b" />
-<img width="1920" height="1080" alt="NURFILZAH ADIBAH GITHUB GRAF RESULT" src="https://github.com/user-attachments/assets/d10f0c94-ca25-49bc-b49b-1c67865b3db6" />
+<img width="1920" height="1023" alt="NURFILZAH ADIBAH GITHUB GRAF RESULT" src="https://github.com/user-attachments/assets/6f8e4e13-2000-4c0f-b171-9cdab3e192de" />
+<img width="1920" height="1021" alt="NURFILZAH ADIBAH GITHUB GRAF RESULT 1" src="https://github.com/user-attachments/assets/d74d079a-7661-4e05-ad23-bf4375961ca7" />
+
+
+
 
 
 
