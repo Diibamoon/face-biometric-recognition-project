@@ -58,5 +58,6 @@ The project generates:
 The face biometric recognition system achieved an accuracy of 80% based on 10 tested samples. Eight samples were correctly recognised, while two samples were incorrectly predicted. The average similarity score was 0.85. Therefore, the system demonstrates moderate recognition performance based on the sample dataset.
 
 ## Result
-<img width="1920" height="1080" alt="Screenshot 2026-08-30 223037" src="https://github.com/user-attachments/assets/b9e6ad55-1255-4455-a3a6-81ca67ccb66c" />
+<img width="1920" height="1021" alt="Screenshot 2026-08-30 223037(1)" src="https://github.com/user-attachments/assets/77dde52e-2d8f-44f2-b808-82e4e0c3cc3b" />
+
 
