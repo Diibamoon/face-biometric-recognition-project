@@ -59,5 +59,7 @@ The face biometric recognition system achieved an accuracy of 80% based on 10 te
 
 ## Result
 <img width="1920" height="1021" alt="Screenshot 2026-08-30 223037(1)" src="https://github.com/user-attachments/assets/77dde52e-2d8f-44f2-b808-82e4e0c3cc3b" />
+<img width="1920" height="1080" alt="NURFILZAH ADIBAH GITHUB GRAF RESULT" src="https://github.com/user-attachments/assets/d10f0c94-ca25-49bc-b49b-1c67865b3db6" />
+
 
 
